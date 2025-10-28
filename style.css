@@ -1,0 +1,107 @@
+body {
+    background-image: url(assets/images/background-1-blur.jpeg);
+    background-repeat: no-repeat; 
+    background-size: cover; 
+    background-position: center; 
+    background-attachment: fixed;
+    height: 100vh; 
+    margin: 0;
+    font-family: 'Arial', sans-serif;
+}
+
+#formContainer {
+    margin: 60px auto 30px;
+    width: 70%;
+    padding: 20px;
+    background-color: white;
+    border-radius: 20px;
+    
+}
+
+#containerDiv {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+
+}
+
+#taskTextBox {
+    width: 100%;
+    resize: none;
+    padding: 10px;
+    box-sizing: border-box;
+    font-family: 'Arial', sans-serif;
+    border-radius: 10px;
+    border: 1px solid #ccc;
+}
+
+input#timeTextBox {
+    width: 100%;
+    padding: 10px;
+    box-sizing: border-box;
+    font-family: 'Arial', sans-serif;
+    border-radius: 10px;
+    border: 1px solid #ccc;
+}
+
+#buttonsContainer {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+#buttonsContainer>button:hover {
+    transition: all .2s ease-in-out;
+    transform: scale(1.05);
+}
+
+.card {
+
+    border-radius: 10px;
+    margin: 10px;
+    padding: 15px;
+    padding-top: 20px;
+    width: 160px;
+    height: 200px;
+    position: relative;
+    background-image: url('./assets/images/note-bg.jpg');
+    background-size: 600px 600px;
+    background-position: 50% 50%;
+    background-repeat: no-repeat;
+    word-wrap: break-word;
+}
+
+@font-face {
+    font-family: 'Handwriting';
+    src: url('/assets/fonts/michelle\ digital\ handwritten.ttf');
+}
+
+.cardText {
+    max-height: 120px;
+    overflow-y: auto;
+    font-family: 'Handwriting', Arial, sans-serif;
+    font-size: 17px;
+
+}
+
+.dateDisplay {
+    position: absolute;
+    bottom: 10px;
+    font-size: 14px;
+    
+}
+
+.card>span {
+    position: absolute;
+    top: 5px;
+    right: 5px;
+    cursor: pointer;
+    font-size: 12px;
+    opacity: 50%;
+
+}
+
+.card>span:hover {
+    transition: all .2s ease-in-out;
+    opacity: 1;
+}
